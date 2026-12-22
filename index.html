@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1f4636">
 <title>Iflal & Shahani wedding</title>
-<meta name="claude:search" content="An interactive wedding invitation for Iflal Ahamed and Fathima Shahani on Friday 25 December 2026 at 4.00 PM at the groom's home. Guests tap a gold seal to slide apart two curved green velvet doors tied with a gold rope bow and bouquet, revealing a beige card in an ornate green and gold arched frame, with the names fading in, the couple's message, a scratch-to-reveal heart, a countdown and a map link, with soft background music and a mute button. Made for phones. Also called a digital wedding card, e-invite or nikah invitation.">
+<meta name="claude:search" content="An interactive wedding invitation for Iflal Ahamed and Fathima Shahani on Friday 25 December 2026 at 4.00 PM at the groom's home. Guests tap a gold monogram ringed with roses to swing open two emerald damask doors decorated with lush red, blush and ivory rose clusters, revealing a beige card in an ornate green and gold arched frame, with the names fading in, the couple's message, a scratch-to-reveal heart, a countdown and a map link, with soft background music and a mute button. Made for phones. Also called a digital wedding card, e-invite or nikah invitation.">
 <link rel="artifact-thumbnail" href="preview.jpg">
 <meta name="description" content="Friday, 25 December 2026 · 4.00 PM · Groom's home. Tap to open your invitation.">
 <meta property="og:type" content="website">
@@ -114,44 +114,51 @@ footer p{font-style:italic}
 .pre.opened .archtop{transform:none;opacity:1;transition:transform 1.2s ease .5s,opacity 1.2s ease .5s}
 
 /* doors */
-#intro{position:fixed;inset:0;z-index:50;overflow:hidden;pointer-events:none}
-#intro>*{pointer-events:auto}
-.door{position:absolute;top:0;bottom:0;width:50%;background:var(--pat),var(--velvet);background-size:28px,auto;transition:transform 1.7s cubic-bezier(.65,0,.25,1)}
-.door.l{left:0;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H45C45 30 100 34 100 50C100 66 45 70 45 100H0Z'/%3E%3C/svg%3E") 0 0/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H45C45 30 100 34 100 50C100 66 45 70 45 100H0Z'/%3E%3C/svg%3E") 0 0/100% 100%}
-.door.r{right:0;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M100 0H55C55 30 0 34 0 50C0 66 55 70 55 100H100Z'/%3E%3C/svg%3E") 0 0/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M100 0H55C55 30 0 34 0 50C0 66 55 70 55 100H100Z'/%3E%3C/svg%3E") 0 0/100% 100%}
-.door .edge{position:absolute;inset:0;width:100%;height:100%}
-.door .spray{position:absolute;width:62%;max-width:170px;height:auto;aspect-ratio:170/120;color:var(--gold2)}
-.door.l .spray.a{left:6%;top:7%}
-.door.l .spray.b{left:6%;bottom:7%;transform:scaleY(-1)}
-.door.r .spray.a{right:6%;top:7%;transform:scaleX(-1)}
-.door.r .spray.b{right:6%;bottom:7%;transform:scale(-1,-1)}
-.backdrop{position:absolute;inset:0;background:var(--paper);transition:opacity .9s ease .9s;z-index:-1}
-.bouquet{position:absolute;left:50%;top:50%;translate:-50% -54%;width:min(250px,64vw);height:auto;transition:opacity .45s ease,transform .6s ease}
-#open{position:absolute;left:50%;bottom:calc(6% + env(safe-area-inset-bottom,0px));translate:-50% 0;width:128px;height:128px;border:0;background:none;padding:0;cursor:pointer;transition:opacity .4s,transform .4s}
-#open svg{width:100%;height:100%;display:block}
-#intro .ttl{position:absolute;left:50%;translate:-50% 0;top:calc(3.5% + env(safe-area-inset-top,0px));text-align:center;color:var(--em);transition:opacity .4s;pointer-events:none;width:max-content}
-#intro .ttl .wi{font:italic 600 clamp(16px,4.4vw,20px)/1.2 "Cormorant Garamond",serif;color:var(--gold3);margin-bottom:6px}
-#intro .ttl .script{font-size:clamp(40px,11vw,54px);line-height:1.05}
-#intro .ttl .amp2{font-size:clamp(24px,6vw,30px);color:var(--gold);line-height:.9}
-#intro.open .door.l{transform:translateX(-102%)}
-#intro.open .door.r{transform:translateX(102%)}
-#intro.open .bouquet{opacity:0;transform:scale(1.15)}
-#intro.open #open,#intro.open .ttl{opacity:0;pointer-events:none}
-#intro.open #open{transform:scale(.7)}
-#intro.open .backdrop{opacity:0}
+#intro{position:fixed;inset:0;z-index:50;overflow:hidden;perspective:1800px;--damask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%23d4b46a' stroke-opacity='.3' stroke-width='1'%3E%3Cpath d='M32 14c6 8 6 14 0 18c-6-4-6-10 0-18zM32 50c6-8 6-14 0-18c-6 4-6 10 0 18zM14 32c8-6 14-6 18 0c-4 6-10 6-18 0zM50 32c-8-6-14-6-18 0c4 6 10 6 18 0z'/%3E%3Ccircle cx='32' cy='32' r='2.5'/%3E%3Ccircle cx='0' cy='0' r='5'/%3E%3Ccircle cx='64' cy='0' r='5'/%3E%3Ccircle cx='0' cy='64' r='5'/%3E%3Ccircle cx='64' cy='64' r='5'/%3E%3C/g%3E%3C/svg%3E")}
+.door{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;transition:transform 1.9s cubic-bezier(.6,.02,.25,1);
+background:linear-gradient(118deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.09) 44%,rgba(255,255,255,0) 60%),var(--damask),var(--velvet);background-size:auto,64px,auto}
+.door.l{left:0;transform-origin:0 50%;box-shadow:inset 12px 12px 0 -2px rgba(0,0,0,0),inset -2px 0 0 #8a6a2e}
+.door.r{right:0;transform-origin:100% 50%}
+.door::before{content:"";position:absolute;inset:12px;border:1.5px solid var(--gold2);pointer-events:none;z-index:1}
+.door.l::before{right:6px}.door.r::before{left:6px}
+.door::after{content:"";position:absolute;top:0;bottom:0;width:5px;background:linear-gradient(90deg,#7d5e1f,#f3df9f,#7d5e1f);z-index:2}
+.door.l::after{right:0}.door.r::after{left:0}
+.door .fl{position:absolute;width:min(64vw,370px);height:auto;z-index:2}
+.door.l .fl.t{top:-6px;left:-6px}
+.door.l .fl.b{bottom:-6px;left:-6px;transform:scaleY(-1)}
+.door.r .fl.t{top:-6px;right:-6px;transform:scaleX(-1)}
+.door.r .fl.b{bottom:-6px;right:-6px;transform:scale(-1,-1)}
+.cart{position:absolute;z-index:4;left:50%;top:calc(21% + env(safe-area-inset-top,0px));translate:-50% 0;width:min(80vw,340px);padding:14px 16px 12px;text-align:center;border-radius:14px;background:#f8f0e2;color:var(--em);
+box-shadow:inset 0 0 0 1.5px var(--gold),inset 0 0 0 5px #f8f0e2,inset 0 0 0 6px var(--gold2),0 14px 30px rgba(0,0,0,.45);transition:opacity .5s,transform .6s}
+.cart .wi{font:italic 600 clamp(16px,4.4vw,19px)/1.2 "Cormorant Garamond",serif;color:var(--gold3)}
+.cart .script{font-size:clamp(36px,10vw,46px);line-height:1.1}
+.cart .script i{font-style:normal;color:var(--gold)}
+.wreath{position:absolute;z-index:3;left:50%;top:56%;translate:-50% -50%;width:min(74vw,290px);height:auto;pointer-events:none;transition:opacity .5s,transform .7s}
+#open{position:absolute;z-index:4;left:50%;top:56%;translate:-50% -50%;width:min(38vw,150px);aspect-ratio:1;border-radius:50%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;
+background:radial-gradient(circle at 35% 30%,#fff1c4,#d9b867 40%,#9c7a33 75%,#6e5220);box-shadow:0 10px 24px rgba(0,0,0,.5);transition:opacity .5s,transform .6s}
+#open .mono{width:76%;aspect-ratio:1;border-radius:50%;display:grid;place-content:center;background:var(--velvet);box-shadow:inset 0 0 0 2px var(--gold2),0 0 0 3px #8a6a2e;color:var(--gold2)}
+#open .mono b{font:400 clamp(30px,8vw,38px)/1 "Pinyon Script",cursive}
+.tap{position:absolute;z-index:4;left:50%;top:calc(56% + min(37vw,145px) + 8px);translate:-50% 0;padding:8px 20px;border-radius:999px;background:rgba(248,240,226,.95);color:var(--em);font:italic 700 18px "Cormorant Garamond",serif;box-shadow:inset 0 0 0 1px var(--gold),0 6px 16px rgba(0,0,0,.35);white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.burst{position:absolute;left:50%;top:56%;width:14px;height:16px;border-radius:80% 10% 80% 10%;z-index:5;pointer-events:none;opacity:0;animation:burst 1.7s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) rotate(0) scale(.6)}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1.1)}}
+#intro.open .door.l{transform:rotateY(-100deg)}
+#intro.open .door.r{transform:rotateY(100deg)}
+#intro.open .cart{opacity:0;transform:translateY(-30px)}
+#intro.open #open,#intro.open .wreath{opacity:0;transform:scale(1.25);pointer-events:none}
+#intro.open .tap{opacity:0}
 #intro.gone{display:none}
 
 /* falling blossoms */
 .petals{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
-.petals i{position:absolute;top:-24px;width:14px;height:14px;opacity:0}
-.petals i::before,.petals i::after{content:"";position:absolute;inset:0;border-radius:50% 0;background:#fffdf6;box-shadow:inset -2px -2px 0 rgba(184,146,74,.45)}
-.petals i::after{transform:rotate(90deg)}
+.petals i{position:absolute;top:-24px;width:13px;height:15px;opacity:0;border-radius:80% 10% 80% 10%;background:#b81f35;box-shadow:inset -2px -3px 4px rgba(0,0,0,.22)}
+.petals i:nth-child(3n){background:#f2c2b8}
+.petals i:nth-child(3n+1){background:#fbf1e2}
 .petals.on i{animation:fall linear infinite}
 @keyframes fall{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:.95}100%{opacity:.95;transform:translate(50px,110vh) rotate(400deg)}}
 .bob{animation:bob 2s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(5px)}}
-#open .pulse{animation:pulse 2.2s ease-in-out infinite;transform-origin:50% 50%}
-@keyframes pulse{50%{transform:scale(1.05)}}
+#open{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(230,207,148,.25),0 10px 24px rgba(0,0,0,.5)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
 
 /* music button */
@@ -179,47 +186,21 @@ background:var(--velvet);color:var(--gold2);box-shadow:inset 0 0 0 1.5px var(--g
 </svg>
 
 <div id="intro" role="dialog" aria-label="Wedding invitation cover">
- <div class="backdrop"></div>
- <div class="door l">
-  <svg class="spray a" viewBox="0 0 170 120"><use href="#sprig"/></svg><svg class="spray b" viewBox="0 0 170 120"><use href="#sprig"/></svg>
-  <svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none"><path d="M44 0C44 30 99 34 99 50C99 66 44 70 44 100" stroke="#e6cf94" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M39 0C39 31 92 35 92 50C92 65 39 69 39 100" stroke="#b8924a" stroke-width="1.2" stroke-dasharray="2 4" vector-effect="non-scaling-stroke"/><rect x="0" y="0" width="100" height="100" stroke="#b8924a" stroke-width="2" vector-effect="non-scaling-stroke"/></g></svg>
- </div>
- <div class="door r">
-  <svg class="spray a" viewBox="0 0 170 120"><use href="#sprig"/></svg><svg class="spray b" viewBox="0 0 170 120"><use href="#sprig"/></svg>
-  <svg class="edge" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none"><path d="M56 0C56 30 1 34 1 50C1 66 56 70 56 100" stroke="#e6cf94" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M61 0C61 31 8 35 8 50C8 65 61 69 61 100" stroke="#b8924a" stroke-width="1.2" stroke-dasharray="2 4" vector-effect="non-scaling-stroke"/><rect x="0" y="0" width="100" height="100" stroke="#b8924a" stroke-width="2" vector-effect="non-scaling-stroke"/></g></svg>
- </div>
-
- <svg class="bouquet" viewBox="0 0 260 300" aria-hidden="true">
-  <g stroke="#b8924a" stroke-width="2.2" fill="none" stroke-linecap="round">
-   <path d="M130 160L120 290M130 160L130 292M130 160L140 290M130 160L110 286M130 160L150 286"/>
-  </g>
-  <g fill="#c9a75c"><ellipse cx="70" cy="112" rx="14" ry="5" transform="rotate(-30 70 112)"/><ellipse cx="190" cy="112" rx="14" ry="5" transform="rotate(30 190 112)"/><ellipse cx="92" cy="60" rx="13" ry="5" transform="rotate(-60 92 60)"/><ellipse cx="168" cy="60" rx="13" ry="5" transform="rotate(60 168 60)"/><ellipse cx="54" cy="150" rx="13" ry="5" transform="rotate(-10 54 150)"/><ellipse cx="206" cy="150" rx="13" ry="5" transform="rotate(10 206 150)"/></g>
-  <use href="#flower" x="96" y="64" width="40" height="40"/><use href="#flower" x="124" y="56" width="44" height="44"/><use href="#flower" x="76" y="96" width="38" height="38"/>
-  <use href="#flower" x="146" y="94" width="40" height="40"/><use href="#flower" x="110" y="100" width="42" height="42"/><use href="#flower" x="62" y="128" width="30" height="30"/>
-  <use href="#flower" x="170" y="128" width="30" height="30"/><use href="#flower" x="118" y="24" width="30" height="30"/>
-  <use href="#bud" x="84" y="50" width="14" height="14"/><use href="#bud" x="164" y="44" width="14" height="14"/><use href="#bud" x="58" y="108" width="12" height="12"/><use href="#bud" x="190" y="104" width="12" height="12"/><use href="#bud" x="100" y="140" width="12" height="12"/><use href="#bud" x="150" y="140" width="12" height="12"/><use href="#bud" x="136" y="12" width="11" height="11"/><use href="#bud" x="104" y="30" width="11" height="11"/>
-  <g fill="none" stroke-linecap="round">
-   <path d="M130 196C100 170 54 166 50 186C46 206 96 208 130 196Z" stroke="#8a6a2e" stroke-width="8"/>
-   <path d="M130 196C160 170 206 166 210 186C214 206 164 208 130 196Z" stroke="#8a6a2e" stroke-width="8"/>
-   <path d="M130 196C112 222 100 246 88 276M130 196C148 222 160 246 172 276" stroke="#8a6a2e" stroke-width="8"/>
-   <path d="M130 196C100 170 54 166 50 186C46 206 96 208 130 196Z" stroke="#ecd9a4" stroke-width="4" stroke-dasharray="6 3"/>
-   <path d="M130 196C160 170 206 166 210 186C214 206 164 208 130 196Z" stroke="#ecd9a4" stroke-width="4" stroke-dasharray="6 3"/>
-   <path d="M130 196C112 222 100 246 88 276M130 196C148 222 160 246 172 276" stroke="#ecd9a4" stroke-width="4" stroke-dasharray="6 3"/>
-  </g>
-  <circle cx="130" cy="196" r="11" fill="#c9a75c" stroke="#8a6a2e" stroke-width="3"/>
- </svg>
-
- <div class="ttl"><p class="wi">Wedding Invitation</p><p class="script">Iflal</p><p class="script amp2">&amp;</p><p class="script">Shahani</p></div>
-
- <button id="open" type="button" aria-label="Tap to open the invitation">
-  <svg viewBox="0 0 120 120" aria-hidden="true"><g class="pulse">
-   <defs><radialGradient id="seal" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff4cf"/><stop offset=".45" stop-color="#d9b867"/><stop offset="1" stop-color="#8a6a2e"/></radialGradient></defs>
-   <path d="M60 4l7 6 9-3 4 8 9 1 1 9 8 4-3 9 6 7-6 7 3 9-8 4-1 9-9 1-4 8-9-3-7 6-7-6-9 3-4-8-9-1-1-9-8-4 3-9-6-7 6-7-3-9 8-4 1-9 9-1 4-8 9 3z" fill="url(#seal)" stroke="#8a6a2e" stroke-width="1.5"/>
-   <circle cx="60" cy="60" r="38" fill="none" stroke="#fff4cf" stroke-width="1.2" stroke-dasharray="2 3"/>
-   <text x="60" y="56" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="17" fill="#1f4636">Tap to</text>
-   <text x="60" y="76" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="17" fill="#1f4636">Open</text>
-  </g></svg>
- </button>
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="rP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0566a"/><stop offset=".45" stop-color="#b01f34"/><stop offset="1" stop-color="#5a0915"/></linearGradient>
+  <radialGradient id="rC"><stop offset="0" stop-color="#3d050c"/><stop offset="1" stop-color="#8e1426"/></radialGradient>
+  <linearGradient id="bP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde8e1"/><stop offset=".5" stop-color="#eeb4a9"/><stop offset="1" stop-color="#b06a62"/></linearGradient>
+  <radialGradient id="bC"><stop offset="0" stop-color="#9a5049"/><stop offset="1" stop-color="#e3a297"/></radialGradient>
+  <linearGradient id="iP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbf2"/><stop offset=".5" stop-color="#f3e2c4"/><stop offset="1" stop-color="#c2a074"/></linearGradient>
+  <radialGradient id="iC"><stop offset="0" stop-color="#a88a5c"/><stop offset="1" stop-color="#ead5ad"/></radialGradient>
+  <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f9a5c"/><stop offset="1" stop-color="#22422a"/></linearGradient>
+ </defs></svg>
+ <div class="door l"><svg class="fl t" viewBox="0 0 300 300" aria-hidden="true"></svg><svg class="fl b" viewBox="0 0 300 300" aria-hidden="true"></svg></div>
+ <div class="door r"><svg class="fl t" viewBox="0 0 300 300" aria-hidden="true"></svg><svg class="fl b" viewBox="0 0 300 300" aria-hidden="true"></svg></div>
+ <div class="cart"><p class="wi">Wedding Invitation</p><p class="script">Iflal <i>&amp;</i> Shahani</p></div>
+ <svg class="wreath" id="wreath" viewBox="-150 -150 300 300" aria-hidden="true"></svg>
+ <button id="open" type="button" aria-label="Tap to open the invitation"><span class="mono"><b>I&amp;S</b></span></button>
+ <p class="tap">Tap to open</p>
 </div>
 
 <div class="petals" id="petals" aria-hidden="true"></div>
@@ -387,19 +368,60 @@ background:var(--velvet);color:var(--gold2);box-shadow:inset 0 0 0 1.5px var(--g
   mbtn.setAttribute('aria-label', on ? 'Background music: on. Tap to mute' : 'Background music: off. Tap to play');
  });
 
+ // hand-drawn roses for the doors
+ const OUT = 'M0 0C-26-6-34-38-14-47C-6-51 6-51 14-47C34-38 26-6 0 0Z';
+ const rose = (x, y, r, p, a = 0) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${r / 50})">` +
+  `<circle cx="3" cy="5" r="40" fill="#000" opacity=".18"/>` +
+  [0, 72, 144, 216, 288].map(t => `<path d="${OUT}" transform="rotate(${t})" fill="url(#${p}P)" stroke="#000" stroke-opacity=".12"/>`).join('') +
+  [36, 126, 216, 306].map(t => `<path d="${OUT}" transform="rotate(${t}) scale(.74)" fill="url(#${p}P)" stroke="#000" stroke-opacity=".1"/>`).join('') +
+  [20, 140, 260].map(t => `<path d="${OUT}" transform="rotate(${t}) scale(.48)" fill="url(#${p}P)"/>`).join('') +
+  `<circle r="12" fill="url(#${p}C)"/><path d="M-8 3C-10-7 4-12 8-3C11 5 1 10-5 5M-3 1C-3-3 3-3 3 1" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="1.6"/></g>`;
+ const leaf = (x, y, a, k = 1) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="M0 0C14-16 44-18 66 0C44 18 14 16 0 0Z" fill="url(#lf)"/><path d="M3 0H60" stroke="#173019" stroke-width="1.2" opacity=".55"/></g>`;
+ const gyp = (x, y, a) => `<g transform="translate(${x} ${y}) rotate(${a})"><g stroke="#9fb08a" stroke-width=".9" fill="none"><path d="M0 0L34-10M0 0L38 6M0 0L26 18M16-5L22-18M20 3L30 14"/></g><g fill="#fffdf5" stroke="#d9cdb4" stroke-width=".5">${[[34,-10],[38,6],[26,18],[22,-18],[30,14],[28,-4],[18,10],[40,-2]].map(([u, v]) => `<circle cx="${u}" cy="${v}" r="2.6"/>`).join('')}</g></g>`;
+ const bud = (x, y, a) => `<g transform="translate(${x} ${y}) rotate(${a})"><path d="M0 8C-6 2-5-6 0-9C5-6 6 2 0 8Z" fill="url(#rP)"/><path d="M0 8C-5 6-7 2-6-2M0 8C5 6 7 2 6-2" stroke="#3f6b3a" stroke-width="2" fill="none"/></g>`;
+ const corner = [
+  ...[[150,40,10,1.3],[196,20,-14,1.1],[178,98,35,1.2],[38,172,95,1.3],[14,214,80,1.1],[112,150,55,1.1],[236,58,12,.9],[72,232,100,.9]].map(v => leaf(...v)),
+  ...[[204,120,30],[132,204,60],[248,92,6],[90,252,78]].map(v => gyp(...v)),
+  ...[[220,38,40],[240,78,60],[60,220,150],[36,250,170],[164,166,120]].map(v => bud(...v)),
+  rose(196, 62, 20, 'i', 15), rose(84, 182, 22, 'b', 70), rose(152, 118, 26, 'r', 30), rose(104, 76, 32, 'b', 10), rose(54, 124, 40, 'i', -20), rose(122, 26, 40, 'b', 50), rose(42, 42, 58, 'r', 0)
+ ].join('');
+ document.querySelectorAll('.door .fl').forEach(f => f.innerHTML = corner);
+ const pals = ['r', 'b', 'i', 'b'];
+ $('wreath').innerHTML = Array.from({length: 8}, (_, i) => {
+  const a = i * 45, rad = a * Math.PI / 180, R = 104;
+  const la = (a + 22.5) * Math.PI / 180;
+  return leaf(Math.cos(la) * R, Math.sin(la) * R, a + 112, .8) + leaf(Math.cos(la) * R, Math.sin(la) * R, a - 68, .7) +
+   gyp(Math.cos(la) * (R + 8), Math.sin(la) * (R + 8), a + 22.5);
+ }).join('') + Array.from({length: 8}, (_, i) => {
+  const rad = i * 45 * Math.PI / 180;
+  return rose(Math.cos(rad) * 104, Math.sin(rad) * 104, i % 2 ? 17 : 24, pals[i % 4], i * 40);
+ }).join('');
+
  const intro = $('intro');
  const openDoors = () => {
   if (intro.classList.contains('open')) return;
   intro.classList.add('open');
+  if (!calm) {
+   const cols = ['#b81f35', '#f2c2b8', '#fbf1e2', '#8e1426', '#eeb4a9'];
+   for (let i = 0; i < 30; i++) {
+    const b = document.createElement('i'), a = (i / 30) * Math.PI * 2, d = 140 + (i * 53) % 160;
+    b.className = 'burst';
+    b.style.background = cols[i % cols.length];
+    b.style.setProperty('--x', Math.cos(a) * d + 'px');
+    b.style.setProperty('--y', Math.sin(a) * d + 'px');
+    b.style.setProperty('--r', (i * 67) % 540 + 'deg');
+    intro.appendChild(b);
+   }
+  }
   music.start();
   mbtn.classList.add('show');
   root.classList.add('opened');
   petals.classList.add('on');
   document.body.classList.remove('locked');
-  setTimeout(() => intro.classList.add('gone'), calm ? 50 : 1900);
+  setTimeout(() => intro.classList.add('gone'), calm ? 50 : 2000);
  };
  $('open').addEventListener('click', openDoors);
- intro.addEventListener('click', e => { if (e.target.closest('.door,.bouquet')) openDoors(); });
+ intro.addEventListener('click', e => { if (e.target.closest('.door,.cart')) openDoors(); });
 
  const cv = $('scratch'), ctx = cv.getContext('2d', {willReadFrequently: true});
  let done = false, moves = 0, drawing = false, last = null;
